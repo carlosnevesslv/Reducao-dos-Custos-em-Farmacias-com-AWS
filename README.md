@@ -1,13 +1,13 @@
-#RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
+# RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
 
 Data: 24 de fevereiro de 2026
 Empresa: Farmácia do Povo
 Responsável: Carlos Henrique
 
-##Introdução
+## Introdução
 Este relatório apresenta o processo de implementação de ferramentas na empresa Farmácia do Povo, realizado por Carlos Henrique. O objetivo do projeto foi elencar 3 serviços AWS com a finalidade de realizar a diminuição de custos imediatos e otimização da operação em nuvem.
 
-##Descrição do Projeto
+## Descrição do Projeto
 O projeto de implementação de ferramentas foi dividido em 3 etapas, focadas em migrar de modelos de custos fixos para modelos sob demanda e otimizados.
 
 Etapa 1:
@@ -25,7 +25,7 @@ Etapa 3:
 - Foco da ferramenta: Servidores Privados Virtuais (VPS) simplificados com custo fixo.
 - Descrição de caso de uso: Hospedagem do sistema de gestão interna e do site da farmácia em um ambiente com preço previsível e pacotes que incluem transferência de dados, evitando surpresas na fatura no final do mês com taxas de saída de dados variáveis.
 
-##Conclusão
+## Conclusão
 A implementação de ferramentas na empresa Farmácia do Povo tem como esperado a redução de desperdícios com recursos subutilizados e uma economia estimada de 30% a 50% nos custos de infraestrutura, o que aumentará a eficiência e a produtividade da empresa. Recomenda-se a continuidade da utilização das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da empresa.
 
 Assinatura do Responsável pelo Projeto:
