@@ -28,6 +28,5 @@ Etapa 3:
 ## Conclusão
 A implementação de ferramentas na empresa Farmácia do Povo tem como esperado a redução de desperdícios com recursos subutilizados e uma economia estimada de 30% a 50% nos custos de infraestrutura, o que aumentará a eficiência e a produtividade da empresa. Recomenda-se a continuidade da utilização das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da empresa.
 
-Assinatura do Responsável pelo Projeto:
-
-Carlos Henrique
+## Assinatura do Responsável pelo Projeto:
+Carlos Henrique N. S.
